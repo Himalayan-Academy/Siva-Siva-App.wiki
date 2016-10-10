@@ -1,0 +1,4 @@
+revIgniter
+
+== Future Directions ==
+We are looking to integrate this framework with revIgniter as closely as possible.

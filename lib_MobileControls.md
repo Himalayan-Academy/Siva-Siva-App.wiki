@@ -1,1 +1,11 @@
-started this doc
+title Authentication Sequence
+
+Alice->Bob: Authentication Request
+note right of Bob: Bob thinks about it
+Bob->Alice: Authentication Response
+
+A->B: text
+
+A-->B: text
+
+A->A: text

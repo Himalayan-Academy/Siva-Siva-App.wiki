@@ -38,7 +38,9 @@ The **loader stack**
   5. behavior_SivaSivaViewScrolling
   6. model_SivaSiva.livecodescript
 
- and behaviolaunches and reads **config.json**. Based on the data it acquires from that file it proceeds to load resources in the following order: libraries, behaviors, backscripts and then frontscripts. After all that loading it proceeds to load the module specified in the **config.json** as the home module.
+* Once the home portal is built and display the initialization is complete
+
+BR: the following is from the previous framework.
 
 > **Locations of interest:** This happens in the stack script of the loader stack in the ```loadAppConfiguration``` and ```_initializeDependencies``` handlers. The home module loading is triggered by ```goHome``` command.
 

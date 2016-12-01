@@ -1,5 +1,5 @@
 # Life cycle of the Siva Siva App
-The Siva Siva App is composed of multiple modules which make the user visible part of the app. The user interacts and benefit from those modules which can be developed independently of each other. All modules share a common [API](api.md) and can access features provides by [our libraries](libraries.md).
+The Siva Siva App is composed of multiple modules which make the user visible part of the app. The user interacts and benefit from those modules which can be developed independently of each other. David Bovil set up the current structure to mirror RevIgniter folder/directory layout.
 
 ---
 
@@ -11,11 +11,26 @@ This stack serves the same purpose as what we used to call a **splash stack** in
 
  Remember that **the loader is a binary stack** so be careful when working on it because we can't merge changes.
 
-### The configuration file
-The [config.json](https://github.com/Himalayan-Academy/Siva-Siva-App/blob/master/source/config.json) holds a lot of information about which libraries, front/back scripts, behaviors should load. Besides that, it tells the loader stack which module should be considered the *home module* which is the first one to launch.
+### The main portal, configuration file
+The [models/model_SivaSiva/model_SivaSiva.j\](https://github.com/Himalayan-Academy/Siva-Siva-App/blob/master/source/config.json) holds a lot of information about which libraries, front/back scripts, behaviors should load. Besides that, it tells the loader stack which module should be considered the *home module* which is the first one to launch.
+
+### Assets Folder
+This contains sitewide images and sound and possibly other icons
+
+### Behaviors Folder
+Scripts that can be attached to different cards or scripts used globally
+
+### Controllers
+Scripts that do "controller" work... like a menu
+
+### Libraries
+Scripts that are globally available all the time by being "libraried" with "start using" on start up.
+
+### Models Folder
+Scripts that manage data, These are also all initialized at start up with "start using"
 
 ### Modules folder
-Each module is self-contained in its own folder inside this folder. You can learn more about them [at their own documentation page](modules.md).
+Each module is self-contained in its own folder inside this folder. You can learn more about them [at their own documentation page](modules.md).  The developer may use any global handler or encapsulate much of his or her code into the one module folder as needed. There are of course certain global requirements that all developers will need and should follow the global convention/scripts whereever functions use across the entire app would otherwise be duplicated. i.e. encapsulated code for a given module should be unique to that module, otherwise it should be part of a global script(s)
 
 ### Shared folder
 This folder holds static assets that could be used between modules such as audio or graphical items.
@@ -40,8 +55,13 @@ The **loader stack**
 
 * Once the home portal is built and display the initialization is complete
 
-BR: the following is from the previous framework.
 
-> **Locations of interest:** This happens in the stack script of the loader stack in the ```loadAppConfiguration``` and ```_initializeDependencies``` handlers. The home module loading is triggered by ```goHome``` command.
+
+> **Locations of interest:** 
+  * Do do a trace yourself, open the behavior attached to card 1 of the loader stack:
+    * behavior_initSivaSiva.livecodescript  # set a break point on the preopenstack handler to watch what happens.
+      * the handler "init_AppConfiguration" is the point where it all starts.
+
+This happens in the stack script of the loader stack in the ```loadAppConfiguration``` and ```_initializeDependencies``` handlers. The home module loading is triggered by ```goHome``` command.
 
 > **Warning:** Right now, the loader stack will ```lock error dialogs``` and direct error output to the ```sivasiva.log``` log file. We're investigating removing this because we're having silent errors on mobile devices that are tricky to debug.

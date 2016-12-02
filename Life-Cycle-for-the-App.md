@@ -61,7 +61,3 @@ The **loader stack**
   * Do do a trace yourself, open the behavior attached to card 1 of the loader stack:
     * behavior_initSivaSiva.livecodescript  # set a break point on the preopenstack handler to watch what happens.
       * the handler "init_AppConfiguration" is the point where it all starts.
-
-This happens in the stack script of the loader stack in the ```loadAppConfiguration``` and ```_initializeDependencies``` handlers. The home module loading is triggered by ```goHome``` command.
-
-> **Warning:** Right now, the loader stack will ```lock error dialogs``` and direct error output to the ```sivasiva.log``` log file. We're investigating removing this because we're having silent errors on mobile devices that are tricky to debug.

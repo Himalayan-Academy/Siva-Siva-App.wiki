@@ -25,7 +25,7 @@ It is handy to indicate the difference between required parameters and optional 
     end dialogue_Display
 
 ## Commands, Private Commands and Messages
-It's could practice to distinguish between normal commands that are called in scripts in the normal way and handlers that are designed to be called by a system level event or using `send` or `dispatch`. For event-like handlers use:
+It's good practice to distinguish between normal commands that are called in scripts in the normal way and handlers that are designed to be called by a system level event or using `send` or `dispatch`. For event-like handlers use:
 
     on refreshDisplay
       - code here

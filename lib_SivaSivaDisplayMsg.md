@@ -1,4 +1,4 @@
-Source: from Scott Rossi, via Jacque... then added to the repo as a separate lib by Brahmanathaswami. We can extend this and needed... for now you can show a msg in your module by calling:
+Source: from Scott Rossi, via Jacque... then added to the repo as a separate lib by Brahmanathaswami. We can extend/improve this as needed... for now you can show a msg in your module by calling:
 this is dyncamically created custom control using a background grc and a field by tweaking the template field and the template graphic and then creating on the fly... allows for dynamic changes.
 
 ## showCustomMsg pShow,pMsg,pLoc,pWidth,pHeight

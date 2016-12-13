@@ -11,14 +11,18 @@ If a handler is in a library or a model it should be named using the underscore 
 
 For example a handler that displays a dialogue might be called:
 
-    command dialogue_Display someMsg, pWidth
+    command dialogue_Display
       -- code here
     end dialogue_Display
 
 and be placed in a library called `lib_Dialogue`.
 
 ## Parameter Naming
-It is handy to indicate the difference between required parameters and optional parameters by omitting the standard "p" prefix to a parameter name for required parameters. So in the example above the parameter `someMsg` is required (there is no default message supplied by the script), while `pWidth` is optional and can be omitted in most cases.
+It is handy to indicate the difference between required parameters and optional parameters by omitting the standard "p" prefix to a parameter name for required parameters. So in the example below the parameter `someMsg` is required (there is no default message supplied by the script), while `pWidth` is optional and can be omitted in most cases.
+
+    command dialogue_Display someMsg, pWidth
+      -- code here
+    end dialogue_Display
 
 ## Commands, Private Commands and Messages
 It's could practice to distinguish between normal commands that are called in scripts in the normal way and handlers that are designed to be called by a system level event or using `send` or `dispatch`. For event-like handlers use:

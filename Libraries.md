@@ -1,5 +1,5 @@
 # Introduction
-Libraries contains code to be used across modules. You can check the current libraries [at the shared/libs folder](https://github.com/Himalayan-Academy/Siva-Siva-App/tree/master/source/shared/libs). Having a library present at that folder is not enough to make it autoload, you need to fill the correct information in ```config.json```.
+Libraries contains code to be used across modules. You can check the current libraries [at the shared/libs folder](https://github.com/Himalayan-Academy/Siva-Siva-App/tree/master/source/libraries). Having a library present at that folder is not enough to make it autoload, you need to fill the correct information in ```config.json```.
 
 # Current libraries
 

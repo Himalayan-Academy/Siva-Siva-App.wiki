@@ -20,6 +20,33 @@ and be placed in a library called `lib_Dialogue`.
 ## Parameter Naming
 It is handy to indicate the difference between required parameters and optional parameters by omitting the standard "p" prefix to a parameter name for required parameters. So in the example above the parameter `someMsg` is required (there is no default message supplied by the script), while `pWidth` is optional and can be omitted in most cases.
 
+## Commands, Private Commands and Messages
+It's could practice to distinguish between normal commands that are called in scripts in the normal way and handlers that are designed to be called by a system level event or using `send` or `dispatch`. For event-like handlers use:
+
+    on refreshDisplay
+      - code here
+    end refreshDisplay
+
+naming the handler this way signals that a developer is encouraged to interact with the code by sending or dispatching a message to the script - ie `dispatch "refreshDisplay" to group 1`. Ideally all the handlers that are designed to handle events are grouped together at the top of a script and optionally marked as a script section (see below).
+
+On the other hand a command that is called in the normal way within a script would be styled:
+
+    command addTextToField
+      - code here
+    end addTextToField
+
+Whenever it is possible handlers that are specific to the internal workings of a script should be designated private using the private keyword and for clarity prefixed with and underscore:
+
+    private command _addTextToField
+      - code here
+    end _addTextToField
+
+    private function _getTextFromField
+      - code here
+    end _getTextFromField
+
+This aids clarity, and speeds up script execution.
+
 ## SivaSiva Names
 Stacks that are clearly specific to the SivaSiva app can or perhaps should use SivaSiva in the stacks name. This may make the name a bit longer, but it indicates a more narrow functionality that is specific to this particular app. For example `lib_SivaSiva` or `lib_SivaSivaPortal`.
 

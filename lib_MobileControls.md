@@ -4,6 +4,24 @@ This stack has been moved from a frontscript to a library.
 
 The suggestion is to split this into general and more specific libraires - for instance lib_MobileScroller and lib_MobileAdio etc ?
 
+Setting Mobile Scrollers
+Pass your functions or call commands in
+lib_MobileControl
+behavior_ViewSivaSivaScrolling
+# @ David… need to clarify or refactor to one or the other?
+For Fields or groups
+-- create vertical scroller on top of field
+set the mobile_VerticalScroller of fld "quote" to "scrolling gems field"
+Or
+set the mobile_VerticalScroller of grp "portal" to "portal scroller"
+-- delete named vertical scroller (often on closeStack)
+scroller_Delete "scrolling gems field"
+ -- automatically update the formatted rect of the scroller
+scroller_SetFormattedRect
+
+You can find “set the mobile_VerticalScroller” on line 35 of the card script of stack Siva-Siva-App
+
+
 ## Handlers
 
 - [G formatted_VerticalRect](../blob/master/libraries/lib_MobileControls.livecodescript#L27-L32)

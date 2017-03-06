@@ -4,7 +4,7 @@
 
 * binfile://app-package-folder/assets/books/somefile.txt
 
-* # this works:
+* this works:
 
 * binfile:/app-package-folder/assets/books/somefile.txt
 

@@ -5,7 +5,7 @@
 	* [[Style-Guide.md]]
 * Behaviors
 * [[Models.md]]
-	*  jnanam.md]]
+	* [[jnanam.md]]
 	* [[model_SivaSiva.md]]
 	* [[model_SivaSivaConfig.md]]
 	* [[model_SivaSivaFiles.md]]

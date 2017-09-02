@@ -1,10 +1,10 @@
-* [[Framework]]
+* Framework
 	* [[API-docs]]
 	* [[Life-Cycle-for-the-App]]
 	* [[Navigation-Portals]]
 	* [[Style-Guide]]
 * Behaviors
-* [[Models]]
+* Models
 	* [[jnanam]]
 	* [[model_SivaSiva]]
 	* [[model_SivaSivaConfig]]

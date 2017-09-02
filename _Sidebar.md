@@ -1,4 +1,4 @@
-* [[Framework]]
+* Framework
 	* [[API-docs]]
 	* [[Life-Cycle-for-the-App]]
 	* [[Navigation-Portals]]

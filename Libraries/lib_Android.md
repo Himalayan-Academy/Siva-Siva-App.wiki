@@ -1,1 +1,0 @@
-You can find the latest version of the script [here](../blob/master/libraries/lib_Android.livecodescript).Here we place hanlders that are specific tot he Android platform.Put any Android only handlers in here.## Handlers- [M backKey](../blob/master/libraries/lib_Android.livecodescript#L16-L23)

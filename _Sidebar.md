@@ -1,4 +1,4 @@
-* [[Libraries]]
+* Libraries
   * [[lib_Dialogs]]
   * [[lib_Android]]
 - [[Models]]

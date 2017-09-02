@@ -5,8 +5,7 @@
 	* [[Navigation-Portals]]
 	* [[Style-Guide]]
 * Behaviors
-* [[_Models]]
-	* [[models]]
+* [[Models]]
 	* [[jnanam]]
 	* [[model_SivaSiva]]
 	* [[model_SivaSivaConfig]]
@@ -14,7 +13,7 @@
 	* [[model_SivaSivaLog]]
 	* [[model_SivaSivaPrefs]]
 * [[Modules]]
-* [[_Libraries]]
+* [[Libraries]]
 	* [[aagDataStorageLib]]
 	* [[aagDBLib]]
 	* [[lib_Android]]

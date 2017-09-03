@@ -9,7 +9,7 @@ The side bar is only a list view top level list items may be files or not. ee.g
 
 has no corresponding .md file. so you just put it in the side bar as a label.
 
-But Libraries.md  is a valid wiki pages so you can use it both as a top level item on the bar with no indent like this:
+But Libraries.md  is a valid wiki page so you can use it both as a top level item on the bar with no indent like this:
 
 * [[Libraries]]  and it will link to the wiki page
 

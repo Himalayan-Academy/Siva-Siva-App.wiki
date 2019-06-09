@@ -7,7 +7,7 @@
 * SivaSivaPortal-Home(Binary)
 * Responsive-Design
     * [[UIHandlers.md]]
-* [[Libraries]]
+* Libraries
 	* [[Libraries.md]]
 * Models
 	* [[aagDataStorageLib.md]]
@@ -16,7 +16,7 @@
 * [[Modules]]
     *[[Modules.md]]
 * Platform Specific
-    * Android-Specific-Issues.md*
+    * Android-Specific-Issues.md
 * Feedback-Brainstorm
  	* [[User-Beta-Feedback]]
 * _Sidebar

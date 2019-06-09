@@ -1,32 +1,19 @@
 * [[Framework]]
 	* [[Introduction]]
 	* [[Life-Cycle-Directory-Hierarchy]]
-	* [[Navigation-Portals]]
 	* [[Style-Guide]]
-* Behaviors
-* Models
-	* [[jnanam]]
-	* [[model_SivaSiva]]
-	* [[model_SivaSivaConfig]]
-	* [[model_SivaSivaFiles]]
-	* [[model_SivaSivaLog]]
-	* [[model_SivaSivaPrefs]]
-* [[Modules]]
+* [[Navigation]]
+    * [[Navigation-lib_SivaSivaPortal]]
+* [[SivaSivaPortal-Home(Binary)]]*
+* [[Responsive-Design]]
+    * [[UIHandlers.md]]*
 * [[Libraries]]
-	* [[aagDataStorageLib]]
-	* [[aagDBLib]]
-	* [[lib_Android]]
-	* [[lib_Dialogs]]
-	* [[lib_MobileControls]]
-	* [[lib_SivaSiva]]
-	* [[lib_SivaSivaBookmark]]
-	* [[lib_SivaSivaBrowser]]
-	* [[lib_SivaSivaDevelopment]]
-	* [[lib_SivaSivaLegacy]]
-	* [[lib_SivaSivaMedia]]
-	* [[lib_SivaSivaPortal]]
-	* [[lib_Yaml]]
-	* [[Scripts]]
+	* [[Libraries.md]]
+* Models
+	* [[aagDataStorageLib.md]]
+	* [[aagDBLib.md]]
+	* [[jnanam.md]]	
+* [[Modules]]
 * Platform Specific
 * Feedback-Brainstorm
  	* [[User-Beta-Feedback]]

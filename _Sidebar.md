@@ -3,10 +3,10 @@
 	* [[Life-Cycle-Directory-Hierarchy]]
 	* [[Style-Guide]]
 * Navigation
-    * [[lib_SivaSivaPortal]]
+	* [[lib_SivaSivaPortal.md]]
 * SivaSivaPortal-Home(Binary)
 * Responsive-Design
-    * [[UIHandlers.md]]
+	* [[UIHandlers.md]]
 * Libraries
 	* [[Libraries.md]]
 * Models
@@ -14,11 +14,11 @@
 	* [[aagDBLib.md]]
 	* [[jnanam.md]]	
 * [[Modules]]
-    *[[Modules.md]]
+	*[[Modules.md]]
 * Platform Specific
-    * Android-Specific-Issues.md
+	* Android-Specific-Issues.md
 * Feedback-Brainstorm
- 	* [[User-Beta-Feedback]]
+	* [[User-Beta-Feedback]]
 * _Sidebar
 
 

@@ -1,6 +1,6 @@
 * [[Framework]]
-	* [[API-docs]]
-	* [[Life-Cycle-for-the-App]]
+	* [[Introduction]]
+	* [[Life-Cycle-Directory-Hierarchy]]
 	* [[Navigation-Portals]]
 	* [[Style-Guide]]
 * Behaviors

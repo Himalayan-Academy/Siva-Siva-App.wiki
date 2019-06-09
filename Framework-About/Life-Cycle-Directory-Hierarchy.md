@@ -3,16 +3,15 @@ The Siva Siva App is composed of multiple modules which make the user visible pa
 
 ---
 
-## Life Cycle
-
 
 ### The Siva-Siva-App.livecode aka "Loader"  stack
+
 This stack serves the same purpose as what we used to call a **splash stack** in the old days. It is responsible for initializing the app and loading the necessary resources. This is **the stack you open in the IDE when you want to work on the app**.  It also displays the portal stack called _Siva-Siva-Portal.livecode. Which also call _the home stack_ . then it is hidden. To make a standalone, make it the top winder view from the Window menu in the IDE. It has all the OS settings, the stackfile and inclusion we needed,
 
 Remember that **the loader is a binary stack** so be careful when working on it because we can't merge changes. You may need to stack the stack when you do a branch upload, or if you have 
 
 ### ```/behaviors/behaviors_InitSivaSivaProject.livecodescript```
- Card 1 of  Siva-Siva-App.livecode has this behavior which does the initialization of the app. It main jobs are:
+Card 1 of  Siva-Siva-App.livecode has this behavior which does the initialization of the app. It main jobs are:
  - Be sure all necessary files a part of the stackfile
      - uses the disk file Siva-Siva-App.json for this
   - start using all the library and models etc.
@@ -21,8 +20,9 @@ Remember that **the loader is a binary stack** so be careful when working on it 
   - finally it boots the Siva-Siva-Portal.livecode, _home_ stack, and hides itself
    
 
- 
-### The main portal, configuration file
+**(STOP EDITING HERE)**
+
+e main portal, configuration file
 
 The [models/model_SivaSiva/model_SivaSiva.json]
 

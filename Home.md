@@ -16,7 +16,7 @@ But Libraries.md  is a valid wiki page so you can use it both as a top level ite
 
 ## CAVEAT: 
 
-You cannot then have  folder on disk named "Libraries" otherwise the wiki breaks.. you have make it a different name like "Libraries-About" 
+You cannot then have  folder on disk named "Libraries" otherwise the wiki breaks.. you have make it a different name like "Libraries-About"  (on disk, not the side bar)
 
 Clone repository to see how this works.
 

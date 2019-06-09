@@ -1,0 +1,1 @@
+You can find the latest version of the script [here]```models/aagDBLib.livecode```
